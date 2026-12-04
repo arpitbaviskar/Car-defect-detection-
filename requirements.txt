@@ -1,0 +1,12 @@
+# Module 1 - AI Car Damage Detection
+# Recommended: Python 3.10 or 3.11
+#
+# Install PyTorch separately if needed for your OS/GPU:
+# https://pytorch.org/get-started/locally/
+
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+PyYAML>=6.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
